@@ -5,13 +5,10 @@ An interactive 3D phone demo showcasing a privacy screen feature built with Reac
 
 ![Privacy Display](https://img.shields.io/badge/React-18-blue) ![CSS](https://img.shields.io/badge/Pure_CSS-3D-green) ![License](https://img.shields.io/badge/License-MIT-yellow)
 
----
 
 ## Overview
 
 Move your cursor around the screen to rotate a 3D phone model and watch the privacy filter activate in real time. The screen darkens as the viewing angle increases — simulating how a real anti-spy display works.
-
----
 
 ## Features
 
@@ -22,5 +19,3 @@ Move your cursor around the screen to rotate a 3D phone model and watch the priv
 - **Idle Animation** — Phone auto-rotates when no interaction is detected
 - **Mobile Ready** — Responsive layout with auto-animation on touch devices
 - **Dark Theme** — Full black background with ambient orb effects
-
----
