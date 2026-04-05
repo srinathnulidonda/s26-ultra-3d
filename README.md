@@ -194,10 +194,10 @@ galaxy-s26-privacy-demo/
 
 | | |
 |:--|:--|
-| 🌐 **Live Demo** | [galaxy-s26-privacy-demo.vercel.app](https://galaxy-s26-privacy-demo.vercel.app) |
-| 📦 **Source Code** | [github.com/srinathnulidonda/galaxy-s26-privacy-demo](https://github.com/srinathnulidonda/galaxy-s26-privacy-demo) |
+| 🌐 **Live Demo** | [s26-ultra.vercel.app/](https://s26-ultra.vercel.app/) |
+| 📦 **Source Code** | [github.com/srinathnulidonda/s26-ultra-3d](https://github.com/srinathnulidonda/s26-ultra-3d) |
 | 📖 **Documentation** | [View README](./README.md) |
-| 🐛 **Issues** | [GitHub Issues](https://github.com/srinathnulidonda/galaxy-s26-privacy-demo/issues) |
+| 🐛 **Issues** | [GitHub Issues](https://github.com/srinathnulidonda/s26-ultra-3d/issues) |
 
 <br />
 
