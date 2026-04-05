@@ -17,7 +17,7 @@ Experience the future of smartphone privacy with realistic 3D physics and stunni
 
 <br />
 
-<a href="https://galaxy-s26-privacy-demo.vercel.app">
+<a href="https://s26-ultra.vercel.app/">
   <img src="https://img.shields.io/badge/Live_Demo-galaxy--s26--privacy--demo.vercel.app-5B4CD5?style=for-the-badge&logo=vercel&logoColor=white" alt="Live Demo" />
 </a>
 
@@ -211,11 +211,11 @@ galaxy-s26-privacy-demo/
 
 <br />
 
-<a href="https://galaxy-s26-privacy-demo.vercel.app">
+<a href="https://s26-ultra.vercel.app/">
   <img src="https://img.shields.io/badge/Experience_Demo-galaxy--s26--privacy--demo.vercel.app-5B4CD5?style=for-the-badge&logo=vercel&logoColor=white" />
 </a>
 &nbsp;
-<a href="https://github.com/srinathnulidonda/galaxy-s26-privacy-demo">
+<a href="https://github.com/srinathnulidonda/s26-ultra-3d">
   <img src="https://img.shields.io/badge/View_Source-GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 
